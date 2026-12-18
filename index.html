@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Rauanny Lash Designer | Extensão de Cílios em Paço do Lumiar - MA</title>
+<meta name="description" content="Rauanny Lash Designer, extensão de cílios em Novo Horizonte, Paço do Lumiar - MA. Realçando olhares e elevando a autoestima todos os dias. Agende pelo WhatsApp.">
+<meta property="og:title" content="Rauanny Lash Designer | Extensão de Cílios em Paço do Lumiar - MA">
+<meta property="og:description" content="Extensão de cílios em Novo Horizonte, Paço do Lumiar - MA. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.pexels.com/photos/5017084/pexels-photo-5017084.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=1200&amp;fit=crop">
+<meta name="theme-color" content="#fdf3f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c96a8c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+:root { color-scheme: light; --creme: #fdf3f6; --creme-2: #f9e3ea; --creme-3: #f0c3d3; --bronze: #c96a8c; --marrom: #a04a6c; --marrom-2: #7a2f4d; --preto: #2a1a20; --texto: #3a2a30; --texto-suave: #8a6f78; --branco: #ffffff; --linha: #f3dde5; --raio: 18px; --sombra: 0 10px 30px rgba(142, 58, 92, 0.09); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background-color: #fdf3f6; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--texto); background-color: #fdf3f6; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--preto); line-height: 1.15; font-weight: 700; }
+h1 { font-size: clamp(2.3rem, 9vw, 3.6rem); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.6rem, 5.5vw, 2.2rem); margin-bottom: 0.7rem; }
+h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
+p { color: var(--texto); }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+.container { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+.container-estreito { max-width: 760px; }
+.rotulo { font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bronze); font-weight: 700; margin-bottom: 0.5rem; }
+.rotulo-claro { color: #f6dbe4; }
+
+/* topo */
+.topo { position: sticky; top: 0; z-index: 50; background: rgba(253, 243, 246, 0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); }
+.topo-inner { max-width: 1080px; margin: 0 auto; padding: 0.7rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
+.marca { font-family: Georgia, serif; font-weight: 400; font-size: 1.05rem; letter-spacing: 0.02em; color: var(--preto); text-decoration: none; white-space: nowrap; }
+.nav-topo { display: flex; gap: 0.9rem; overflow-x: auto; scrollbar-width: none; }
+.nav-topo::-webkit-scrollbar { display: none; }
+.nav-topo a { text-decoration: none; font-size: 0.86rem; color: var(--texto-suave); white-space: nowrap; padding: 0.2rem 0; border-bottom: 2px solid transparent; }
+.nav-topo a.ativo { color: var(--marrom-2); border-bottom-color: var(--bronze); font-weight: 600; }
+
+/* palco / trilho */
+.palco { position: relative; }
+.trilho { display: block; }
+.painel { display: block; }
+html.js .trilho { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+html.js .trilho::-webkit-scrollbar { display: none; }
+html.js .painel { flex: 0 0 100%; width: 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+
+/* hero */
+.hero { position: relative; min-height: 88vh; display: flex; align-items: flex-end; overflow: hidden; background: #2a1a20; }
+.hero-fundo { position: absolute; inset: 0; background-image: url("https://images.pexels.com/photos/5017084/pexels-photo-5017084.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1500&fit=crop"); background-size: cover; background-position: center 30%; }
+.hero-fundo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 14, 12, 0.10) 0%, rgba(20, 14, 12, 0.30) 35%, rgba(20, 14, 12, 0.80) 60%, rgba(20, 14, 12, 0.95) 85%, rgba(20, 14, 12, 0.98) 100%); }
+.hero-conteudo { position: relative; z-index: 2; width: 100%; max-width: 1080px; margin: 0 auto; padding: 2rem 1.25rem 2.6rem; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6); }
+.hero h1 { color: #ffffff; font-weight: 400; letter-spacing: 0.01em; margin-bottom: 0.4rem; }
+.hero-slogan { color: #ffffff; font-size: 1.08rem; max-width: 30ch; margin-bottom: 0.4rem; }
+.hero-local { color: #ffffff; font-size: 1rem; font-weight: 500; letter-spacing: 0.01em; margin-bottom: 1.3rem; }
+.hero-botoes { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+
+/* botões */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.85rem 1.3rem; border-radius: 999px; font-weight: 700; font-size: 0.95rem; text-decoration: none; border: 0; cursor: pointer; transition: transform 0.15s, filter 0.15s; font-family: inherit; }
+.btn:active { transform: scale(0.98); }
+.btn svg { width: 1.15rem; height: 1.15rem; flex: 0 0 auto; }
+.btn-primario { background: var(--marrom-2); color: #ffffff; box-shadow: 0 8px 20px rgba(142, 58, 92, 0.22); }
+.btn-primario:hover { filter: brightness(1.08); }
+.btn-insta { background: #25d366; color: #ffffff; box-shadow: 0 8px 20px rgba(18, 140, 126, 0.24); }
+.btn-insta:hover { filter: brightness(0.94); }
+.btn-vazio { background: rgba(255, 255, 255, 0.1); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.55); }
+.btn-vazio:hover { background: rgba(255, 255, 255, 0.22); }
+.btn-largo { width: 100%; }
+
+/* seções */
+.secao { padding: 3.2rem 0; }
+.secao-creme { background: linear-gradient(160deg, #fdf3f6 0%, #f9e3ea 100%); }
+
+/* sobre */
+.sobre-grid { display: grid; gap: 1.6rem; align-items: center; }
+.sobre-img { min-width: 0; }
+.sobre-img img { width: 100%; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--raio); box-shadow: var(--sombra); }
+.sobre-texto p { margin-bottom: 1rem; }
+@media (min-width: 760px) { .sobre-grid { grid-template-columns: 1fr 1fr; gap: 2.4rem; } }
+
+/* cards */
+.cards { display: grid; gap: 1rem; margin-top: 1.4rem; }
+@media (min-width: 760px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+.card { background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); padding: 1.4rem; box-shadow: var(--sombra); display: flex; flex-direction: column; gap: 0.5rem; }
+.card p { color: var(--texto-suave); font-size: 0.95rem; flex: 1; }
+.card .btn { margin-top: 0.6rem; font-size: 0.88rem; padding: 0.75rem 1rem; }
+.card-icone { width: 46px; height: 46px; border-radius: 12px; background: var(--creme-2); color: var(--marrom); display: flex; align-items: center; justify-content: center; }
+.card-icone svg { width: 26px; height: 26px; }
+
+/* avaliações */
+.avaliacoes-lista { display: grid; gap: 0.9rem; margin-top: 1.2rem; }
+.avaliacao { background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); padding: 1.1rem 1.2rem; box-shadow: var(--sombra); }
+.avaliacao-topo { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; margin-bottom: 0.35rem; }
+.avaliacao-nome { font-weight: 700; color: var(--preto); font-size: 0.95rem; }
+.estrelas { color: #d9a441; letter-spacing: 0.08em; font-size: 0.95rem; white-space: nowrap; }
+.avaliacao-texto { font-size: 0.95rem; color: var(--texto); }
+.avaliacoes-vazio { color: var(--texto-suave); font-size: 0.95rem; margin-top: 0.8rem; }
+.form-avaliacao { background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); padding: 1.3rem; margin-top: 1.6rem; box-shadow: var(--sombra); display: grid; gap: 0.9rem; }
+.form-avaliacao h3 { margin-bottom: 0; }
+.campo { display: grid; gap: 0.3rem; }
+.campo-rotulo { font-size: 0.82rem; font-weight: 700; color: var(--marrom); }
+.campo input, .campo textarea { width: 100%; border: 1px solid var(--linha); border-radius: 12px; padding: 0.75rem 0.9rem; font-family: inherit; font-size: 0.95rem; color: var(--texto); background: var(--creme); outline: none; }
+.campo input:focus, .campo textarea:focus { border-color: var(--bronze); box-shadow: 0 0 0 3px rgba(201, 106, 140, 0.18); }
+.campo-estrelas { display: grid; gap: 0.3rem; }
+.seletor-estrelas { display: flex; gap: 0.2rem; }
+.estrela { background: none; border: 0; font-size: 1.7rem; line-height: 1; color: #d8c9c4; cursor: pointer; padding: 0 0.1rem; }
+.estrela.acesa { color: #d9a441; }
+.form-aviso { font-size: 0.9rem; min-height: 1.2em; }
+.form-aviso.erro { color: #a33a3a; }
+.form-aviso.ok { color: #2f7a4f; }
+
+/* faq */
+.acordeao { margin-top: 1.2rem; display: grid; gap: 0.7rem; }
+.item-faq { background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; overflow: hidden; }
+.faq-pergunta { width: 100%; background: none; border: 0; padding: 1rem 1.1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; text-align: left; font-family: inherit; font-size: 0.98rem; font-weight: 700; color: var(--preto); cursor: pointer; }
+.faq-sinal { position: relative; width: 18px; height: 18px; flex: 0 0 auto; }
+.faq-sinal::before, .faq-sinal::after { content: ""; position: absolute; background: var(--marrom); border-radius: 2px; transition: transform 0.2s; }
+.faq-sinal::before { left: 8px; top: 0; width: 2px; height: 18px; }
+.faq-sinal::after { left: 0; top: 8px; width: 18px; height: 2px; }
+.faq-pergunta[aria-expanded="true"] .faq-sinal::before { transform: rotate(90deg); }
+.faq-resposta { display: none; padding: 0 1.1rem 1rem; }
+.faq-resposta p { color: var(--texto-suave); font-size: 0.95rem; }
+.faq-pergunta[aria-expanded="true"] + .faq-resposta { display: block; }
+.faq-cta { margin-top: 1.6rem; }
+
+/* rodapé */
+.rodape { background: var(--preto); color: rgba(255, 255, 255, 0.86); padding: 2.2rem 0; }
+.rodape-inner { display: grid; gap: 0.5rem; text-align: center; justify-items: center; }
+.rodape-marca { font-family: Georgia, serif; font-weight: 700; font-size: 1.3rem; color: #ffffff; }
+.rodape-marca span { color: var(--creme-3); }
+.rodape-end { font-size: 0.9rem; color: rgba(255, 255, 255, 0.7); }
+.rodape-links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.1rem; justify-content: center; margin-top: 0.4rem; }
+.rodape-links a { color: #ffffff; font-size: 0.9rem; text-decoration: none; border-bottom: 1px solid rgba(122, 47, 77, 0.25); padding-bottom: 1px; }
+
+/* flutuante */
+.insta-float { position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 90; width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(18, 140, 126, 0.35); transition: transform 0.2s; }
+.insta-float:hover { transform: scale(1.06); }
+.insta-float svg { width: 28px; height: 28px; }
+</style>
+<script>
+document.documentElement.classList.add('js');
+setTimeout(function () {
+  if (!window.__rauannyPronto) { document.documentElement.classList.remove('js'); }
+}, 1500);
+</script>
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-inner">
+    <a class="marca" href="#inicio" data-ir="inicio">Rauanny Lash</a>
+    <nav class="nav-topo" aria-label="Seções">
+      <a href="#inicio" data-ir="inicio">Início</a>
+      <a href="#sobre" data-ir="sobre">Sobre</a>
+      <a href="#servicos" data-ir="servicos">Serviços</a>
+      <a href="#avaliacoes" data-ir="avaliacoes">Avaliações</a>
+      <a href="#faq" data-ir="faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="palco" id="palco">
+
+  <div class="trilho" id="trilho">
+
+  <section class="painel hero ativo" id="inicio">
+    <div class="hero-fundo" role="img" aria-label="Mulher com os olhos fechados mostrando cílios alongados"></div>
+    <div class="hero-conteudo">
+      <h1>Rauanny Lash</h1>
+      <p class="hero-local">Extensão de cílios • Paço do Lumiar - MA</p>
+      <div class="hero-botoes">
+        <a class="btn btn-insta" href="https://wa.me/559888047040?text=Ol%C3%A1%2C%20Rauanny!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20extens%C3%A3o%20de%20c%C3%ADlios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg> Agendar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="painel secao" id="sobre">
+    <div class="container sobre-grid">
+      <div class="sobre-img">
+        <img src="https://images.pexels.com/photos/16554435/pexels-photo-16554435.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=900&amp;fit=crop" alt="Aplicação de extensão de cílios em close" width="1200" height="900" loading="lazy">
+      </div>
+      <div class="sobre-texto">
+        <p class="rotulo">Sobre</p>
+        <h2>Extensão de cílios em Novo Horizonte, Paço do Lumiar</h2>
+        <p>Rauanny é lash designer em Novo Horizonte, Paço do Lumiar (MA), e trabalha com extensão de cílios. O atendimento é feito com calma e atenção aos detalhes, para realçar o seu olhar e elevar a sua autoestima.</p>
+        <a class="btn btn-insta" href="https://wa.me/559888047040?text=Ol%C3%A1%2C%20Rauanny!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20extens%C3%A3o%20de%20c%C3%ADlios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg> Agendar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="painel secao secao-creme" id="servicos">
+    <div class="container">
+      <p class="rotulo">Serviços</p>
+      <h2>O que eu faço por você</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c3-5 7-7 10-7s7 2 10 7"></path><path d="M4 12c2.5-3.5 5.5-5 8-5s5.5 1.5 8 5"></path><path d="M7 12c1.5-2 3.2-3 5-3s3.5 1 5 3"></path><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"></circle></svg>
+          </div>
+          <h3>Extensão de cílios</h3>
+          <p>Aplicação de cílios para realçar o olhar, com acabamento caprichado e atenção aos detalhes.</p>
+          <a class="btn btn-insta" href="https://wa.me/559888047040?text=Ol%C3%A1%2C%20Rauanny!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20extens%C3%A3o%20de%20c%C3%ADlios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg> Agendar extensão de cílios</a>
+        </article>
+      </div>
+      <p class="avaliacoes-vazio" style="text-align:left; margin-top:1.4rem;">Os tipos de aplicação e os valores são combinados direto com a Rauanny pelo WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="painel secao secao-creme" id="avaliacoes">
+    <div class="container">
+      <p class="rotulo">Avaliações</p>
+      <h2>Quem já passou por aqui</h2>
+      <div class="avaliacoes-lista" id="listaAvaliacoes"></div>
+      <p class="avaliacoes-vazio" id="avaliacoesVazio">Ainda não há avaliações. Seja a primeira a deixar a sua ✨</p>
+
+      <form class="form-avaliacao" id="formAvaliacao" novalidate>
+        <h3>Deixe sua Avaliação</h3>
+        <div class="campo-estrelas">
+          <span class="campo-rotulo">Sua nota</span>
+          <div class="seletor-estrelas" id="seletorEstrelas" role="radiogroup" aria-label="Nota de 1 a 5 estrelas">
+            <button type="button" class="estrela" data-nota="1" role="radio" aria-checked="false" aria-label="1 estrela">★</button>
+            <button type="button" class="estrela" data-nota="2" role="radio" aria-checked="false" aria-label="2 estrelas">★</button>
+            <button type="button" class="estrela" data-nota="3" role="radio" aria-checked="false" aria-label="3 estrelas">★</button>
+            <button type="button" class="estrela" data-nota="4" role="radio" aria-checked="false" aria-label="4 estrelas">★</button>
+            <button type="button" class="estrela" data-nota="5" role="radio" aria-checked="false" aria-label="5 estrelas">★</button>
+          </div>
+        </div>
+        <label class="campo">
+          <span class="campo-rotulo">Seu Nome</span>
+          <input type="text" id="nomeAvaliacao" name="nome" placeholder="Como você quer aparecer" maxlength="60" required>
+        </label>
+        <label class="campo">
+          <span class="campo-rotulo">Sua Avaliação / Depoimento</span>
+          <textarea id="textoAvaliacao" name="texto" rows="4" placeholder="Conte como foi sua experiência" maxlength="400" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primario btn-largo">Enviar Avaliação</button>
+        <p class="form-aviso" id="avisoAvaliacao" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="painel secao" id="faq">
+    <div class="container container-estreito">
+      <p class="rotulo">FAQ</p>
+      <h2>Dúvidas frequentes</h2>
+      <div class="acordeao" id="acordeao">
+        <div class="item-faq">
+          <button class="faq-pergunta" aria-expanded="false">
+            <span>Onde fica o atendimento?</span>
+            <span class="faq-sinal" aria-hidden="true"></span>
+          </button>
+          <div class="faq-resposta"><p>O atendimento é em Novo Horizonte, Paço do Lumiar - MA. O endereço exato e os horários são combinados pelo WhatsApp.</p></div>
+        </div>
+        <div class="item-faq">
+          <button class="faq-pergunta" aria-expanded="false">
+            <span>Como faço para agendar meu horário?</span>
+            <span class="faq-sinal" aria-hidden="true"></span>
+          </button>
+          <div class="faq-resposta"><p>É só chamar no WhatsApp (98) 8804-7040 ou mandar mensagem no direct do @raulashstudio. Por lá a Rauanny combina o melhor dia e horário com você.</p></div>
+        </div>
+        <div class="item-faq">
+          <button class="faq-pergunta" aria-expanded="false">
+            <span>Quais serviços são feitos?</span>
+            <span class="faq-sinal" aria-hidden="true"></span>
+          </button>
+          <div class="faq-resposta"><p>Extensão de cílios.</p></div>
+        </div>
+        <div class="item-faq">
+          <button class="faq-pergunta" aria-expanded="false">
+            <span>Quanto custa a extensão de cílios?</span>
+            <span class="faq-sinal" aria-hidden="true"></span>
+          </button>
+          <div class="faq-resposta"><p>Os valores são informados pela Rauanny no WhatsApp, junto com os horários disponíveis.</p></div>
+        </div>
+      </div>
+      <a class="btn btn-insta btn-largo faq-cta" href="https://wa.me/559888047040?text=Ol%C3%A1%2C%20Rauanny!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20extens%C3%A3o%20de%20c%C3%ADlios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg> Agendar no WhatsApp</a>
+    </div>
+  </section>
+
+  </div>
+
+</main>
+
+<footer class="rodape">
+  <div class="container rodape-inner">
+    <p class="rodape-marca">Rauanny <span>Lash</span></p>
+    <p class="rodape-end">Extensão de cílios • Novo Horizonte – Paço do Lumiar/MA</p>
+    <div class="rodape-links">
+      <a href="https://instagram.com/raulashstudio" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://instagram.com/raulashstudio" target="_blank" rel="noopener">@raulashstudio</a>
+      <a href="https://wa.me/559888047040" target="_blank" rel="noopener">WhatsApp (98) 8804-7040</a>
+    </div>
+  </div>
+</footer>
+
+<a class="insta-float" href="https://wa.me/559888047040?text=Ol%C3%A1%2C%20Rauanny!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20extens%C3%A3o%20de%20c%C3%ADlios." target="_blank" rel="noopener" aria-label="Agendar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg></a>
+
+<script>
+(function () {
+  var TOPICO = 'rauanny-avaliacoes-a68fe223f134';
+  var URL_NTFY = 'https://ntfy.sh/' + TOPICO;
+
+  /* navegação entre painéis */
+  var trilho = document.getElementById('trilho');
+  var paineis = Array.prototype.slice.call(document.querySelectorAll('.painel'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-ir]'));
+
+  function irPara(id) {
+    var alvo = document.getElementById(id);
+    if (!alvo) return;
+    if (document.documentElement.classList.contains('js') && trilho) {
+      trilho.scrollTo({ left: alvo.offsetLeft, behavior: 'smooth' });
+    } else {
+      alvo.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
+
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('data-ir');
+      if (!id) return;
+      e.preventDefault();
+      irPara(id);
+    });
+  });
+
+  function marcarAtivo() {
+    var centro = window.innerWidth / 2;
+    var atual = paineis[0];
+    paineis.forEach(function (p) {
+      var r = p.getBoundingClientRect();
+      if (r.left <= centro && r.right >= centro) atual = p;
+    });
+    links.forEach(function (a) {
+      if (a.classList.contains('marca')) return;
+      a.classList.toggle('ativo', a.getAttribute('data-ir') === atual.id);
+    });
+  }
+  if (trilho) trilho.addEventListener('scroll', function () { window.requestAnimationFrame(marcarAtivo); }, { passive: true });
+  window.addEventListener('resize', marcarAtivo);
+  marcarAtivo();
+
+  /* FAQ */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-pergunta'), function (btn) {
+    btn.addEventListener('click', function () {
+      var aberto = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', aberto ? 'false' : 'true');
+    });
+  });
+
+  /* estrelas */
+  var nota = 0;
+  var estrelas = Array.prototype.slice.call(document.querySelectorAll('.estrela'));
+  estrelas.forEach(function (b) {
+    b.addEventListener('click', function () {
+      nota = parseInt(b.getAttribute('data-nota'), 10);
+      estrelas.forEach(function (x) {
+        var n = parseInt(x.getAttribute('data-nota'), 10);
+        x.classList.toggle('acesa', n <= nota);
+        x.setAttribute('aria-checked', n === nota ? 'true' : 'false');
+      });
+    });
+  });
+
+  /* avaliações via ntfy */
+  var lista = document.getElementById('listaAvaliacoes');
+  var vazio = document.getElementById('avaliacoesVazio');
+  var form = document.getElementById('formAvaliacao');
+  var aviso = document.getElementById('avisoAvaliacao');
+
+  function escapar(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function renderizar(itens) {
+    lista.innerHTML = '';
+    if (!itens.length) { vazio.style.display = 'block'; return; }
+    vazio.style.display = 'none';
+    itens.forEach(function (it) {
+      var div = document.createElement('div');
+      div.className = 'avaliacao';
+      var n = Math.max(1, Math.min(5, parseInt(it.nota, 10) || 5));
+      div.innerHTML = '<div class="avaliacao-topo"><span class="avaliacao-nome">' + escapar(it.nome) + '</span><span class="estrelas">' + '★'.repeat(n) + '☆'.repeat(5 - n) + '</span></div><p class="avaliacao-texto">' + escapar(it.texto) + '</p>';
+      lista.appendChild(div);
+    });
+  }
+
+  function carregar() {
+    fetch(URL_NTFY + '/json?poll=1&since=all')
+      .then(function (r) { return r.text(); })
+      .then(function (txt) {
+        var itens = [];
+        txt.split('\n').forEach(function (linha) {
+          if (!linha.trim()) return;
+          try {
+            var msg = JSON.parse(linha);
+            if (msg.event !== 'message' || !msg.message) return;
+            var dados = JSON.parse(msg.message);
+            if (dados && dados.nome && dados.texto) itens.push(dados);
+          } catch (e) {}
+        });
+        itens.reverse();
+        renderizar(itens);
+      })
+      .catch(function () { vazio.style.display = 'block'; });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nome = document.getElementById('nomeAvaliacao').value.trim();
+    var texto = document.getElementById('textoAvaliacao').value.trim();
+    aviso.className = 'form-aviso';
+    if (!nota) { aviso.textContent = 'Escolha uma nota de 1 a 5 estrelas.'; aviso.classList.add('erro'); return; }
+    if (!nome || !texto) { aviso.textContent = 'Preencha seu nome e o depoimento.'; aviso.classList.add('erro'); return; }
+    aviso.textContent = 'Enviando...';
+    fetch(URL_NTFY, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ nome: nome, texto: texto, nota: nota })
+    }).then(function (r) {
+      if (!r.ok) throw new Error('falha');
+      aviso.textContent = 'Avaliação enviada. Obrigada! ✨';
+      aviso.classList.add('ok');
+      form.reset();
+      nota = 0;
+      estrelas.forEach(function (x) { x.classList.remove('acesa'); x.setAttribute('aria-checked', 'false'); });
+      setTimeout(carregar, 800);
+    }).catch(function () {
+      aviso.textContent = 'Não foi possível enviar agora. Tente de novo em instantes.';
+      aviso.classList.add('erro');
+    });
+  });
+
+  carregar();
+  window.__rauannyPronto = true;
+})();
+</script>
+</body>
+</html>
